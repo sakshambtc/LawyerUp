@@ -1,0 +1,68 @@
+{
+  "testimonials": [
+    {
+      "id": "test-1",
+      "type": "client",
+      "rating": 5,
+      "text": "The lawyer I worked with was incredibly professional and helped me resolve my case quickly. The platform made it so easy to find the right match for my needs.",
+      "category": "Family Law",
+      "date": "2024-01-15"
+    },
+    {
+      "id": "test-2",
+      "type": "lawyer",
+      "rating": 5,
+      "text": "This platform has been a game-changer for my practice. I've connected with clients who truly need my help, and the matching system is incredibly efficient.",
+      "expertise": "Contract Law",
+      "date": "2024-01-10"
+    },
+    {
+      "id": "test-3",
+      "type": "client",
+      "rating": 5,
+      "text": "I was worried about legal costs, but found an excellent lawyer within my budget. The AI matching feature saved me so much time and stress.",
+      "category": "Employment Law",
+      "date": "2024-01-20"
+    },
+    {
+      "id": "test-4",
+      "type": "lawyer",
+      "rating": 4,
+      "text": "Great platform for new lawyers like me to build a client base. The interface is intuitive and the support team is responsive.",
+      "expertise": "Real Estate Law",
+      "date": "2024-01-18"
+    },
+    {
+      "id": "test-5",
+      "type": "client",
+      "rating": 5,
+      "text": "The transparency in pricing and lawyer profiles gave me confidence in my choice. My case was handled professionally from start to finish.",
+      "category": "Immigration",
+      "date": "2024-01-12"
+    },
+    {
+      "id": "test-6",
+      "type": "lawyer",
+      "rating": 5,
+      "text": "I appreciate how the platform vets clients and ensures serious inquiries. It's helped me focus on cases where I can make a real difference.",
+      "expertise": "Personal Injury",
+      "date": "2024-01-08"
+    },
+    {
+      "id": "test-7",
+      "type": "client",
+      "rating": 4,
+      "text": "Found a lawyer who understood my situation perfectly. The communication tools made it easy to stay updated on my case progress.",
+      "category": "Contract Law",
+      "date": "2024-01-22"
+    },
+    {
+      "id": "test-8",
+      "type": "lawyer",
+      "rating": 5,
+      "text": "The platform's focus on connecting fresher lawyers with clients is brilliant. It's given me opportunities I wouldn't have had otherwise.",
+      "expertise": "Family Law",
+      "date": "2024-01-05"
+    }
+  ]
+}

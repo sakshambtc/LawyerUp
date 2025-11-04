@@ -1,0 +1,51 @@
+{
+  "jobs": [
+    {
+      "id": "job-1",
+      "clientId": "client-1",
+      "title": "Divorce Consultation",
+      "category": "Family Law",
+      "description": "Need help with uncontested divorce proceedings",
+      "status": "in-progress",
+      "lawyerId": "lawyer-1",
+      "lawyerName": "Emily Chen",
+      "lawyerAvatar": "/placeholder.svg?height=100&width=100",
+      "createdAt": "2024-01-15",
+      "updatedAt": "2024-01-20",
+      "budget": 40000,
+      "amountPaid": 25000,
+      "urgency": "medium",
+      "rating": 5
+    },
+    {
+      "id": "job-2",
+      "clientId": "client-1",
+      "title": "Contract Review",
+      "category": "Contract Law",
+      "description": "Review employment contract before signing",
+      "status": "completed",
+      "lawyerId": "lawyer-2",
+      "lawyerName": "Marcus Johnson",
+      "lawyerAvatar": "/placeholder.svg?height=100&width=100",
+      "createdAt": "2023-12-10",
+      "updatedAt": "2023-12-15",
+      "budget": 20000,
+      "amountPaid": 16000,
+      "urgency": "high",
+      "rating": 5
+    },
+    {
+      "id": "job-3",
+      "clientId": "client-1",
+      "title": "Landlord Dispute",
+      "category": "Real Estate",
+      "description": "Security deposit not returned after move-out",
+      "status": "pending",
+      "createdAt": "2024-01-25",
+      "updatedAt": "2024-01-25",
+      "budget": 24000,
+      "amountPaid": 0,
+      "urgency": "low"
+    }
+  ]
+}
